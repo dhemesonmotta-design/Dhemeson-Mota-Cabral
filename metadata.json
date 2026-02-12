@@ -1,0 +1,8 @@
+{
+  "name": "Parceiro Food AI",
+  "description": "Uma plataforma moderna de gestão de restaurantes estilo iFood, com auxílio de IA para criação de cardápios e descrições de marketing.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
